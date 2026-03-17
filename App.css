@@ -1,0 +1,15 @@
+.App {
+  min-height: 100vh;
+  margin: 0;
+  padding: 1.5rem 0.75rem;
+  background: linear-gradient(135deg, #f3f4ff 0%, #ffffff 55%, #f9fafb 100%);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: transparent;
+}
